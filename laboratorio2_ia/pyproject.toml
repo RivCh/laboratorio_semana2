@@ -11,6 +11,7 @@ dependencies = [
     "numpy (>=2.4.4,<3.0.0)",
     "matplotlib (>=3.10.8,<4.0.0)"
 ]
+packages = [{include = "image_processing", from = "src"}]
 
 
 [build-system]
